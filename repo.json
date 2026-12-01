@@ -1,0 +1,70 @@
+{
+  "repo": "BIOSTAR-Desktop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "BIOSTAR Desktop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for BIOSTAR Desktop Intel (7 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "biostar"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/BIOSTAR/B150",
+      "slug": "biostar-b150-series-efi",
+      "title_en": "BIOSTAR B150 Series",
+      "folder": "BIOSTAR-B150-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/BIOSTAR/B85",
+      "slug": "biostar-b85-series-efi",
+      "title_en": "BIOSTAR B85 Series",
+      "folder": "BIOSTAR-B85-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/BIOSTAR/H410",
+      "slug": "biostar-h410-series-efi",
+      "title_en": "BIOSTAR H410 Series",
+      "folder": "BIOSTAR-H410-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/BIOSTAR/H77",
+      "slug": "biostar-h77-series-efi",
+      "title_en": "BIOSTAR H77 Series",
+      "folder": "BIOSTAR-H77-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/BIOSTAR/H81",
+      "slug": "biostar-h81-series-efi",
+      "title_en": "BIOSTAR H81 Series",
+      "folder": "BIOSTAR-H81-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/BIOSTAR/Z490",
+      "slug": "biostar-z490-series-efi",
+      "title_en": "BIOSTAR Z490 Series",
+      "folder": "BIOSTAR-Z490-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/BIOSTAR/Z77",
+      "slug": "biostar-z77-series-efi",
+      "title_en": "BIOSTAR Z77 Series",
+      "folder": "BIOSTAR-Z77-Series",
+      "version": "1.0.8"
+    }
+  ]
+}
