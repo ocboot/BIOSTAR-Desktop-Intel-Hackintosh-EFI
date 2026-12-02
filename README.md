@@ -17,13 +17,13 @@
 
 ## Supported Models
 
-- **BIOSTAR B150 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-B150-Series-EFI.7z) · [Details](https://ocboot.com/biostar-b150-series-efi/)
-- **BIOSTAR B85 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-B85-Series-EFI.7z) · [Details](https://ocboot.com/biostar-b85-series-efi/)
-- **BIOSTAR H410 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-H410-Series-EFI.7z) · [Details](https://ocboot.com/biostar-h410-series-efi/)
-- **BIOSTAR H77 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-H77-Series-EFI.7z) · [Details](https://ocboot.com/biostar-h77-series-efi/)
-- **BIOSTAR H81 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-H81-Series-EFI.7z) · [Details](https://ocboot.com/biostar-h81-series-efi/)
-- **BIOSTAR Z490 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-Z490-Series-EFI.7z) · [Details](https://ocboot.com/biostar-z490-series-efi/)
-- **BIOSTAR Z77 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-Z77-Series-EFI.7z) · [Details](https://ocboot.com/biostar-z77-series-efi/)
+- **BIOSTAR B150 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-B150-Series-EFI.7z) · [Details](https://ocboot.com/biostar-b150-series-hackintosh-efi/)
+- **BIOSTAR B85 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-B85-Series-EFI.7z) · [Details](https://ocboot.com/biostar-b85-series-hackintosh-efi/)
+- **BIOSTAR H410 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-H410-Series-EFI.7z) · [Details](https://ocboot.com/biostar-h410-series-hackintosh-efi/)
+- **BIOSTAR H77 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-H77-Series-EFI.7z) · [Details](https://ocboot.com/biostar-h77-series-hackintosh-efi/)
+- **BIOSTAR H81 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-H81-Series-EFI.7z) · [Details](https://ocboot.com/biostar-h81-series-hackintosh-efi/)
+- **BIOSTAR Z490 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-Z490-Series-EFI.7z) · [Details](https://ocboot.com/biostar-z490-series-hackintosh-efi/)
+- **BIOSTAR Z77 Series** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-Intel-Hackintosh-EFI/releases/download/latest/BIOSTAR-Z77-Series-EFI.7z) · [Details](https://ocboot.com/biostar-z77-series-hackintosh-efi/)
 
 ## Installation Guide
 
